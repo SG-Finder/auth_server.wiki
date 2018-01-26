@@ -1,4 +1,4 @@
-![이벤트 순서도](https://drive.google.com/drive/folders/1JAMcAJwclBHTDdT_mNNGgVXyfFs0dVG5)
+[이벤트 순서도](https://drive.google.com/drive/folders/1JAMcAJwclBHTDdT_mNNGgVXyfFs0dVG5)
 ## Server On Event
 
 ### event-name : connection
