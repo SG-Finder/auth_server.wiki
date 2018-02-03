@@ -30,6 +30,27 @@
 | weapons | [ knife, gun ] | json array | 아이템 목록 |
 | point | 0 | int | 플레이어의 포인트 |
 
+### example
+```json
+{
+    "nickname": "zookeeper",
+    "weapons": [
+        {
+            "name": "knife",
+            "damage": 50,
+            "price": 100,
+            "usableCount": 3
+        },
+        {
+            "name": "gun",
+            "damage": 100,
+            "price": 200,
+            "usableCount": 3
+        }
+    ],
+    "point": 100
+}
+```
 ### Fail
 | Key | Value | Type | Info |
 |-----|-----|-----|-----|
