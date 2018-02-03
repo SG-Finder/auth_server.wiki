@@ -1,4 +1,5 @@
-[이벤트 순서도](https://drive.google.com/drive/folders/1JAMcAJwclBHTDdT_mNNGgVXyfFs0dVG5)
+![matching-server-protocol](/uploads/a8019d71760ee05e73359e1eea752ac4/matching-server-protocol.png)
+
 ## Server On Event
 
 ### event-name : connection
@@ -28,6 +29,7 @@
 
 ```json
 {
+    "from": "gksxodnd007",
     "message": "안녕 나는 코딩하는 오징어야"
 }
 ```
@@ -40,7 +42,8 @@
 
 ```json
 {
-    "permit" : "true"
+    "permit" : "true",
+    "afterEvent" : "none"
 }
 ```
 
@@ -59,7 +62,8 @@
 
 ```json
 {
-    "dataAccess" : "true"
+    "dataAccess" : "true",
+    "afterEvent" : "ready"
 }
 ```
 
@@ -99,12 +103,19 @@
 
 ```json
 {
-    "playersId" : {
-        "playerA" : "gksxodnd007",
-        "playerB" : "gksxodnd1"
-    }
+    "playersId" : [ "gksxodnd007", "gksxodnd3" ],
     "roomId" : "dkasjohf-39"
 }   
+```
+
+### event-name : receiveMessage
+- send data :
+
+```json
+{
+    "from": "gksxodnd007",
+    "message": "안녕 나는 코딩하는 오징어야"
+}
 ```
 
 ### event-name : disconnect
