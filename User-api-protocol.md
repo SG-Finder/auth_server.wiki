@@ -89,10 +89,10 @@
     },
     "weapon": [
         {
-            "id": 1,
             "name": "hand",
             "damage": 0,
-            "price": 0
+            "price": 0,
+            "usableCount": 2147483647
         }
     ],
     "point": 0
