@@ -87,6 +87,14 @@
         "finder": 0,
         "lastWeekRank": 0
     },
+    "weapon": [
+        {
+            "id": 1,
+            "name": "hand",
+            "damage": 0,
+            "price": 0
+        }
+    ],
     "point": 0
 }
 ```
