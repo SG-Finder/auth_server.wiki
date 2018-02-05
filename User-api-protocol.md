@@ -233,9 +233,11 @@
 |-----|-----|-----|-----|
 | userId | gksxodnd | string | 아이디 |
 | userName | 한태웅 | string | 이름 |
+| nickname | zookeeper | string | 플레이어 닉네임 |
 | email | gksxodnd007@gmail.com | string | 이메일 |
 | birth | 1994-05-20 | date | 생년월일 |
 | introduce | 나는 코딩하는 오징어야 | string | 자기소개 |
+> nickname값이 0이면 플레이어를 등록하지 않은 경우이므로 등록하여야함
 
 ### Fail
 - body
