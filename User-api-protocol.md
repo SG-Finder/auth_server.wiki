@@ -73,6 +73,23 @@
 | oneShot | 0 | int | 한번에 적을 찾는 미션 달성 횟수|
 | finder | 0 | int | 짧은 시간안에 적을 찾는 미션 달성 횟수 |
 | lastWeekRank | 0 | int | 플레이어의 랭크(ref: 한판도 실행하지 않았으면 0) |
+> example
+
+```json
+{
+    "nickname": "zookeeper1",
+    "tier": "BRONZE",
+    "score": 0,
+    "history": {
+        "win": 0,
+        "lose": 0,
+        "oneShot": 0,
+        "finder": 0,
+        "lastWeekRank": 0
+    },
+    "point": 0
+}
+```
 
 ### Fail
 - body
